@@ -66,7 +66,7 @@
     "prop-types": "15.8.1",
     "prop-types-extra": "1.1.1",
     "regenerator": "0.14.7",
-    "svgo": "^2.7.0",
+    "svgo": "^4.0.1",
     "typescript": "^5.0.0"
   },
   "dependencies": {
@@ -107,7 +107,7 @@
     "classnames": "2.3.1",
     "color": "4.2.1",
     "crelt": "^1.0.5",
-    "dompurify": "2.3.10",
+    "dompurify": "3.4.0",
     "emoji-mart": "^3.0.0",
     "eventemitter3": "^4.0.7",
     "katex": "0.13.18",
@@ -139,7 +139,7 @@
     "stable": "0.1.8",
     "styled-components": "5.3.3",
     "utility-types": "^3.10.0",
-    "uuid": "8.3.2",
+    "uuid": "14.0.0",
     "validator": "^13.7.0",
     "y-prosemirror": "1.2.1"
   },
