@@ -47,7 +47,7 @@
     "rrule": "^2.7.1",
     "skiff-graphql": "workspace:libs/skiff-graphql",
     "skiff-utils": "workspace:libs/skiff-utils",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "validator": "^13.7.0",
     "windows-iana": "^5.1.0",
     "zod": "^3.22.4"

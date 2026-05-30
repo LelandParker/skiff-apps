@@ -60,7 +60,7 @@
     "graphql": "16.8.1",
     "lodash": "^4.17.21",
     "long": "^5.2.0",
-    "protobufjs": "^7.2.4",
+    "protobufjs": "^8.0.3",
     "semver": "^7.3.5",
     "skiff-crypto": "workspace:libs/skiff-crypto",
     "skiff-crypto-v2": "workspace:libs/skiff-crypto-v2",
@@ -68,7 +68,7 @@
     "skiff-mail-protos": "workspace:libs/skiff-mail-protos",
     "skiff-utils": "workspace:libs/skiff-utils",
     "ts-proto": "^1.105.1",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "varint": "^6.0.0"
   }
 }
